@@ -1,0 +1,13 @@
+CityName,ZoneName,TotalOrders,DeliveredOrders,CancelRatePct,AvgDeliveryMin,LateRatePct,ComplaintRatePct,Refund_EGP
+Alexandria,Smouha,13820,13352,3.39,33.14,9.46,6.35,108617.0
+Alexandria,Sidi Gaber,10954,10591,3.31,33.4,10.14,6.92,88580.0
+Alexandria,Miami,8928,8633,3.3,32.57,6.98,7.43,78449.0
+Alexandria,Agami,5855,5650,3.5,32.39,7.04,4.71,30994.0
+Cairo,Nasr City,18259,17681,3.17,32.67,6.95,6.24,138450.0
+Cairo,New Cairo,16178,15640,3.33,32.63,7.07,4.32,87702.0
+Cairo,Heliopolis,13782,13342,3.19,32.71,7.36,5.08,84324.0
+Cairo,Maadi,13197,12772,3.22,32.78,7.41,6.73,106409.0
+Cairo,Zamalek,11524,11147,3.27,32.71,7.19,5.59,80466.0
+Giza,Mohandessin,11705,11307,3.4,32.6,6.92,4.09,53198.0
+Giza,Sheikh Zayed,10705,10358,3.24,32.59,6.81,4.99,70297.0
+Giza,Dokki,9880,9529,3.55,32.67,7.43,6.79,80608.0

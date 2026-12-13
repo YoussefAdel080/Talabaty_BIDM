@@ -1,0 +1,4 @@
+CityName,TotalOrders,DeliveredOrders,CancelledOrders,CancelRatePct,GMV_Delivered,AvgDeliveryMin,LateRatePct,ComplaintTickets,ComplaintRatePct,Refund_EGP
+Cairo,72940,70582,2358,3.23,26137496.0,32.7,7.17,4071,5.58,497351.0
+Alexandria,39557,38226,1331,3.36,13934304.0,32.97,8.73,2575,6.51,306640.0
+Giza,32290,31194,1096,3.39,11510466.0,32.62,7.04,1684,5.22,204103.0

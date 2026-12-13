@@ -1,0 +1,4 @@
+Top % by predicted risk,Actual positive rate inside,% of all positives captured,Lift (x random)
+5%,0.381,0.234,4.676
+10%,0.271,0.333,3.329
+20%,0.176,0.431,2.156

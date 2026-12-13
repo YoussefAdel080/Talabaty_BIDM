@@ -1,0 +1,7 @@
+Category,Tickets,SharePct,TotalRefund_EGP,MeanRefund_EGP,MedianRefund_EGP,AvgResolutionHours,MedianResolutionHours
+Food Quality,2464,29.58,301221.0,122.25,87.0,13.43,9.56
+Missing Item,1950,23.41,231323.0,118.63,89.0,13.87,9.78
+Wrong Order,1372,16.47,163221.0,118.97,86.0,13.66,9.55
+Cold Food,1135,13.63,138973.0,122.44,90.0,14.13,9.98
+Late Delivery,1108,13.3,137969.0,124.52,86.0,13.67,9.98
+Rider Behavior,301,3.61,35387.0,117.56,94.0,15.18,10.55

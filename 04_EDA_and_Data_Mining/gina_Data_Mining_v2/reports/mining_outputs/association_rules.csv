@@ -1,0 +1,10 @@
+antecedent,consequent,count,support,confidence,lift
+Alexandria + Thu/Fri (>= 18:00),DeliveryMinutes > 45,1465,0.0105,0.2513,3.32
+DeliveryMinutes > 45,HasComplaint,1582,0.0113,0.1493,2.509
+Restaurant Type: Cloud Kitchen,HasComplaint,5181,0.037,0.0922,1.55
+Late Night (23:00-05:00),DeliveryMinutes > 45,359,0.0026,0.0988,1.305
+City: Alexandria,DeliveryMinutes > 45,3338,0.0238,0.0873,1.154
+Cuisine: Coffee,HasComplaint,1003,0.0072,0.0675,1.135
+City: Alexandria,HasComplaint,2575,0.0184,0.0674,1.132
+Dinner Peak (17:00-22:00),DeliveryMinutes > 45,7231,0.0516,0.0841,1.111
+DeliveryMinutes > 45 (Excl. Late Delivery tickets),HasComplaint (Non-Late),474,0.0034,0.0447,0.867

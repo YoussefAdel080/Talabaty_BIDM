@@ -1,0 +1,4 @@
+Model,Val_PR_AUC,Threshold,Accuracy,Precision,Recall,F1,ROC_AUC,PR_AUC
+Logistic Regression,0.034,0.559,0.884,0.047,0.131,0.07,0.526,0.038
+Random Forest,0.034,0.436,0.066,0.033,0.972,0.065,0.527,0.039
+Gradient Boosting,0.036,0.526,0.914,0.058,0.104,0.075,0.534,0.042

@@ -1,0 +1,121 @@
+RestaurantID,RestaurantName,ZoneID,Type,Cuisine,CommissionPct,JoinDate
+R001,Station Green 1,Z03,Cloud Kitchen,Grills,0.22,2024-06-01
+R002,Bab Sushi 2,Z02,Restaurant,Burgers,0.21,2022-06-30
+R003,Corner Grill 3,Z09,Restaurant,Healthy,0.23,2023-10-22
+R004,House Grill 4,Z03,Restaurant,Egyptian,0.2,2023-10-25
+R005,Beit Burger 5,Z01,Restaurant,Pizza,0.23,2019-03-19
+R006,House Pizza 6,Z12,Restaurant,Grills,0.17,2021-02-27
+R007,Station Burger 7,Z12,Restaurant,Burgers,0.15,2020-02-05
+R008,Corner El Sham 8,Z04,Cloud Kitchen,Burgers,0.17,2022-11-06
+R009,Koshk Green 9,Z03,Restaurant,Grills,0.21,2022-04-12
+R010,House Feteer 10,Z07,Restaurant,Coffee,0.22,2023-11-16
+R011,Bab Burger 11,Z07,Restaurant,Burgers,0.21,2018-07-13
+R012,Koshk Pizza 12,Z02,Restaurant,Grills,0.16,2020-10-26
+R013,House El Sham 13,Z03,Cloud Kitchen,Healthy,0.15,2022-09-28
+R014,Bab Sushi 14,Z10,Cloud Kitchen,Asian,0.16,2023-12-12
+R015,Corner Sushi 15,Z06,Cloud Kitchen,Egyptian,0.17,2023-06-20
+R016,Station Pizza 16,Z08,Restaurant,Coffee,0.23,2021-06-06
+R017,Koshk Feteer 17,Z01,Restaurant,Desserts,0.24,2021-05-19
+R018,Beit Grill 18,Z04,Restaurant,Pizza,0.18,2023-11-07
+R019,Beit Cafe 19,Z12,Restaurant,Asian,0.18,2020-02-12
+R020,Station Burger 20,Z12,Restaurant,Coffee,0.15,2023-04-09
+R021,Corner Burger 21,Z08,Cloud Kitchen,Burgers,0.17,2025-03-07
+R022,Beit Pizza 22,Z04,Restaurant,Desserts,0.16,2018-02-21
+R023,Koshk Grill 23,Z09,Restaurant,Egyptian,0.17,2018-04-08
+R024,Beit Feteer 24,Z02,Restaurant,Desserts,0.18,2023-06-03
+R025,Koshk Feteer 25,Z10,Restaurant,Pizza,0.22,2022-08-06
+R026,House Green 26,Z07,Cafe,Pizza,0.24,2020-03-12
+R027,Station Sweets 27,Z01,Restaurant,Coffee,0.2,2020-01-31
+R028,House Burger 28,Z07,Restaurant,Seafood,0.18,2021-12-30
+R029,House El Sham 29,Z09,Restaurant,Grills,0.23,2020-11-06
+R030,Beit Burger 30,Z12,Cloud Kitchen,Coffee,0.17,2024-09-14
+R031,Bab Feteer 31,Z12,Cloud Kitchen,Egyptian,0.17,2024-09-30
+R032,House Sushi 32,Z03,Restaurant,Burgers,0.19,2022-08-21
+R033,Corner Sushi 33,Z03,Cloud Kitchen,Seafood,0.16,2022-11-15
+R034,Station Sweets 34,Z01,Cafe,Desserts,0.23,2020-11-22
+R035,Corner El Sham 35,Z10,Restaurant,Seafood,0.16,2022-02-14
+R036,Beit Cafe 36,Z09,Restaurant,Healthy,0.21,2021-09-14
+R037,Station Feteer 37,Z04,Restaurant,Egyptian,0.21,2024-01-03
+R038,Bab Fish 38,Z01,Restaurant,Seafood,0.2,2021-03-23
+R039,Beit Sweets 39,Z12,Restaurant,Desserts,0.2,2018-07-14
+R040,Bab Sushi 40,Z03,Restaurant,Egyptian,0.17,2018-03-21
+R041,Beit Burger 41,Z02,Restaurant,Burgers,0.18,2020-07-10
+R042,Bab Cafe 42,Z08,Cloud Kitchen,Asian,0.19,2025-02-07
+R043,Corner Green 43,Z02,Cloud Kitchen,Desserts,0.23,2023-12-04
+R044,Beit Burger 44,Z12,Restaurant,Seafood,0.21,2023-10-24
+R045,Corner Grill 45,Z02,Restaurant,Asian,0.21,2023-11-09
+R046,Bab Fish 46,Z06,Restaurant,Asian,0.16,2022-03-19
+R047,Bab El Sham 47,Z10,Cloud Kitchen,Asian,0.22,2024-04-05
+R048,Corner Sweets 48,Z09,Cloud Kitchen,Grills,0.23,2022-12-21
+R049,Corner Cafe 49,Z03,Cloud Kitchen,Healthy,0.21,2023-03-03
+R050,Koshk Grill 50,Z11,Cloud Kitchen,Egyptian,0.23,2023-04-14
+R051,Koshk Pizza 51,Z08,Cafe,Healthy,0.2,2020-03-14
+R052,Corner Burger 52,Z02,Cloud Kitchen,Burgers,0.17,2023-11-02
+R053,House Cafe 53,Z08,Restaurant,Pizza,0.23,2018-09-02
+R054,House Green 54,Z06,Cloud Kitchen,Coffee,0.17,2023-01-01
+R055,Corner Sweets 55,Z08,Cloud Kitchen,Desserts,0.19,2022-12-18
+R056,Station El Sham 56,Z04,Cafe,Healthy,0.21,2022-01-11
+R057,Bab Pizza 57,Z08,Restaurant,Healthy,0.19,2018-09-10
+R058,Beit Green 58,Z01,Restaurant,Desserts,0.15,2022-02-11
+R059,Corner Fish 59,Z07,Cafe,Asian,0.22,2019-09-26
+R060,Koshk Sushi 60,Z12,Restaurant,Healthy,0.2,2023-12-29
+R061,Station Grill 61,Z04,Cafe,Coffee,0.19,2021-10-31
+R062,Koshk Sushi 62,Z12,Restaurant,Pizza,0.17,2021-01-06
+R063,House Cafe 63,Z04,Cloud Kitchen,Grills,0.15,2024-12-30
+R064,Bab Sweets 64,Z10,Cloud Kitchen,Asian,0.17,2024-01-16
+R065,Beit Sushi 65,Z02,Cloud Kitchen,Grills,0.23,2022-10-11
+R066,Bab Sushi 66,Z04,Restaurant,Grills,0.16,2022-04-14
+R067,Beit Burger 67,Z10,Restaurant,Desserts,0.15,2018-05-27
+R068,Corner Burger 68,Z05,Restaurant,Healthy,0.18,2022-04-02
+R069,Bab Grill 69,Z06,Cloud Kitchen,Asian,0.21,2022-11-30
+R070,Beit Grill 70,Z07,Restaurant,Desserts,0.19,2019-06-22
+R071,Koshk Fish 71,Z11,Cloud Kitchen,Egyptian,0.19,2024-11-24
+R072,Corner El Sham 72,Z10,Cloud Kitchen,Coffee,0.17,2022-07-03
+R073,Corner Fish 73,Z02,Restaurant,Asian,0.22,2023-11-14
+R074,Bab Sweets 74,Z07,Restaurant,Grills,0.16,2020-03-17
+R075,Koshk Green 75,Z09,Cloud Kitchen,Desserts,0.23,2022-06-08
+R076,Beit Pizza 76,Z04,Cloud Kitchen,Asian,0.18,2024-11-22
+R077,Beit Pizza 77,Z09,Restaurant,Burgers,0.21,2021-07-27
+R078,Koshk Burger 78,Z06,Restaurant,Grills,0.15,2019-01-21
+R079,Koshk Sushi 79,Z07,Cafe,Healthy,0.2,2022-12-23
+R080,Station Sushi 80,Z07,Cloud Kitchen,Healthy,0.16,2023-08-20
+R081,Corner Grill 81,Z06,Cloud Kitchen,Seafood,0.15,2022-07-11
+R082,Bab Grill 82,Z02,Cloud Kitchen,Seafood,0.15,2024-09-05
+R083,Koshk El Sham 83,Z11,Cloud Kitchen,Desserts,0.16,2022-11-04
+R084,Koshk Sushi 84,Z03,Cloud Kitchen,Burgers,0.17,2023-05-13
+R085,Koshk Pizza 85,Z09,Cloud Kitchen,Healthy,0.19,2023-01-20
+R086,Bab Sweets 86,Z02,Cafe,Egyptian,0.2,2023-07-24
+R087,Beit Feteer 87,Z09,Restaurant,Desserts,0.18,2019-04-17
+R088,Station Pizza 88,Z06,Cloud Kitchen,Coffee,0.23,2024-04-22
+R089,House Cafe 89,Z08,Restaurant,Healthy,0.23,2021-10-04
+R090,Beit El Sham 90,Z09,Cloud Kitchen,Egyptian,0.2,2025-01-16
+R091,Koshk Sweets 91,Z03,Cloud Kitchen,Grills,0.15,2024-03-13
+R092,Beit Grill 92,Z12,Restaurant,Seafood,0.22,2019-06-20
+R093,Corner Sweets 93,Z03,Cloud Kitchen,Asian,0.23,2023-08-20
+R094,Koshk Pizza 94,Z04,Restaurant,Asian,0.18,2019-06-06
+R095,Koshk Fish 95,Z04,Restaurant,Desserts,0.17,2021-02-19
+R096,Koshk El Sham 96,Z05,Restaurant,Asian,0.23,2023-04-22
+R097,Station Cafe 97,Z01,Cloud Kitchen,Burgers,0.22,2023-07-10
+R098,Beit El Sham 98,Z04,Restaurant,Pizza,0.24,2023-12-25
+R099,Station El Sham 99,Z06,Cafe,Coffee,0.21,2021-11-27
+R100,House Sweets 100,Z01,Cloud Kitchen,Burgers,0.2,2023-11-27
+R101,House Sushi 101,Z02,Restaurant,Pizza,0.18,2022-02-15
+R102,Corner Fish 102,Z04,Restaurant,Healthy,0.19,2020-03-11
+R103,Corner Green 103,Z01,Cloud Kitchen,Healthy,0.23,2023-10-29
+R104,House Pizza 104,Z04,Cafe,Asian,0.17,2020-08-20
+R105,Koshk Green 105,Z02,Cloud Kitchen,Healthy,0.16,2022-07-27
+R106,Bab El Sham 106,Z11,Cafe,Grills,0.19,2018-02-01
+R107,Koshk Sushi 107,Z10,Cloud Kitchen,Asian,0.23,2022-07-10
+R108,Station Sweets 108,Z03,Restaurant,Burgers,0.2,2023-07-08
+R109,Bab Pizza 109,Z09,Restaurant,Coffee,0.15,2020-08-31
+R110,Bab Grill 110,Z04,Cafe,Coffee,0.2,2021-11-09
+R111,Koshk Green 111,Z06,Cafe,Egyptian,0.24,2022-10-30
+R112,Koshk Green 112,Z07,Restaurant,Seafood,0.17,2020-05-27
+R113,Koshk Green 113,Z06,Restaurant,Grills,0.2,2020-06-28
+R114,Station Sweets 114,Z12,Cafe,Desserts,0.22,2022-09-27
+R115,Station Burger 115,Z08,Restaurant,Seafood,0.18,2018-10-04
+R116,Beit Pizza 116,Z03,Restaurant,Pizza,0.15,2021-05-02
+R117,Beit Feteer 117,Z05,Cloud Kitchen,Coffee,0.18,2025-01-04
+R118,Bab Sushi 118,Z01,Restaurant,Egyptian,0.18,2021-10-14
+R119,Station Cafe 119,Z02,Cloud Kitchen,Pizza,0.22,2022-08-18
+R120,House Fish 120,Z10,Restaurant,Grills,0.16,2020-09-15
